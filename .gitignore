@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Downloaded and extracted datasets
+data/
+
+# Large media and proposal materials
+*.mp4
+*.mov
+*.avi
+Project Proposal.*
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
